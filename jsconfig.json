@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "baseUrl": "./dmgoldenmarine/src",
+    "paths": {
+      "@/components/*": ["./components/*"],
+      "@/lib/*": ["./lib/*"],
+      "@/config/*": ["./config/*"],
+      "@/locales/*": ["./locales/*"],
+      "@/i18n": ["./app/i18n/i18n.js"]
+    }
+  },
+  "include": ["**/*.js", "**/*.jsx", "**/*.ts", "**/*.tsx", "**/*.mjs"]
+}
