@@ -8,7 +8,7 @@ You may visit the site [HERE](https://)<!--To be updated once domain bought-->
 
 First, rename env.example to .env and provide email and credectial (app passowrd) for the message form at the Contact Us page to work.
 
-You may add language by adding it in `app/locales` and editing the
+You may add language by adding it in `app/locales` and editing the `src/components/LanguageToggle.tsx`.
 
 To run the development server:
 
